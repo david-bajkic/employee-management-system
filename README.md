@@ -25,4 +25,4 @@ REST API backend for managing employees and departments, built with Spring Boot.
 6. Swagger UI available at `http://localhost:8080/swagger-ui/index.html`
 
 ## Frontend
-Companion React frontend available at: [employee-management-frontend](Add_Link_Here)
+Companion React frontend available at: [employee-management-frontend](https://github.com/david-bajkic/employee-management-frontend)
