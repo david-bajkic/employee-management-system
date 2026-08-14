@@ -34,3 +34,5 @@ build/
 
 ### Database config with credentials ###
 application.properties
+
+employee-management-frontend/
